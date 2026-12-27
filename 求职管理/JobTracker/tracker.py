@@ -154,9 +154,10 @@ def record(con, kind, d, actor, ident=None, version=0):
     return get(con, ident)
 
 def agent_session():
-    session = (os.getenv("ORCA_AGENT_SESSION_ID") or os.getenv("JOB_TRACKER_SESSION") or "").strip()
+    session = (os.getenv("ORCA_AGENT_SESSION_ID") or os.getenv("JOB_TRACKER_SESSION")
+               or os.getenv("CLAUDE_CODE_SESSION_ID") or "").strip()
     if not re.fullmatch(r"[A-Za-z0-9._:-]{6,128}", session):
-        raise ValueError("缺少有效会话 ID。在 Orca 外请为当前会话单独设置 JOB_TRACKER_SESSION。")
+        raise ValueError("缺少有效会话 ID。请为当前会话单独设置 JOB_TRACKER_SESSION。")
     return session
 
 def owner_label(row):

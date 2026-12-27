@@ -115,7 +115,7 @@ class TestTracker(unittest.TestCase):
             db.save(self.conn,"job",{},actor,1,6,"release")
 
     def test_legacy_claim_and_missing_session(self):
-        with patch.dict(os.environ,ORCA_AGENT_SESSION_ID="",JOB_TRACKER_SESSION=""):
+        with patch.dict(os.environ,ORCA_AGENT_SESSION_ID="",JOB_TRACKER_SESSION="",CLAUDE_CODE_SESSION_ID=""):
             with self.assertRaises(ValueError):
                 db.save(self.conn,"job",{},"Claude Code",1,1,"claim")
         old=db.save(self.conn,"job",{"owner":"Claude Code"},"本人",1,1)
