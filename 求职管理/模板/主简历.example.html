@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Your Name - Resume</title>
+<style>
+  @page { size: A4; margin: 13mm 15mm 12mm 15mm; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: Calibri, "Segoe UI", Arial, sans-serif;
+    font-size: 11pt;
+    line-height: 1.34;
+    font-variant-ligatures: none;
+    color: #1a1a1a;
+  }
+  a { color: #1a1a1a; text-decoration: none; }
+  h1 { font-size: 21pt; margin: 0 0 2pt; letter-spacing: 0.3pt; }
+  .contact { font-size: 10pt; color: #333; margin-bottom: 7pt; }
+  .contact span + span::before { content: "  |  "; color: #888; white-space: pre; }
+  h2 {
+    font-size: 11pt; text-transform: uppercase; letter-spacing: 0;
+    margin: 10pt 0 4pt; padding-bottom: 2pt; border-bottom: 1px solid #555;
+  }
+  p { margin: 0 0 3pt; }
+  .row { display: flex; justify-content: space-between; align-items: baseline; gap: 12pt; }
+  .row .when { white-space: nowrap; color: #333; }
+  .title { font-weight: bold; }
+  .sub { color: #444; font-style: italic; margin-bottom: 2pt; }
+  ul { margin: 1pt 0 6pt; padding-left: 14pt; }
+  li { margin: 0 0 1.5pt; }
+  code { font-family: Consolas, monospace; font-size: 9.5pt; }
+  .skills li { margin-bottom: 1pt; }
+</style>
+</head>
+<body>
+  <h1>Your Name</h1>
+  <div class="contact">
+    <span>04XX XXX XXX</span><span><a href="mailto:you@example.com">you@example.com</a></span><span><a href="https://www.linkedin.com/in/your-name">linkedin.com/in/your-name</a></span><span>Your City</span>
+  </div>
+
+  <h2>Profile</h2>
+  <p>One or two sentences: your target role, your strongest evidence, and what you want to work on next.</p>
+
+  <h2>Education</h2>
+  <div class="row"><span><span class="title">Degree (Major)</span>, University</span><span class="when">Start – End</span></div>
+  <p>Relevant coursework: Course A, Course B, Course C</p>
+
+  <h2>Skills</h2>
+  <ul class="skills">
+    <li><b>Skill group 1:</b> tools and methods you can explain in an interview</li>
+    <li><b>Skill group 2:</b> tools and methods you can explain in an interview</li>
+  </ul>
+
+  <h2>Projects</h2>
+  <div class="row"><span class="title">Project or role name: one-line description</span><span class="when">Year</span></div>
+  <div class="sub">Personal project / course project / employer · tools used</div>
+  <ul>
+    <li>What you did, how you did it, and a result you can verify</li>
+    <li>Your own part of the work, if it was a team project</li>
+  </ul>
+</body>
+</html>

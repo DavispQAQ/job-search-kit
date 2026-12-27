@@ -1,0 +1,19 @@
+# 个人数据：只留在本机，不提交
+*.pdf
+*.lnk
+*.sqlite*
+backups/
+*.log
+个人文件/
+求职管理/岗位简历/*
+!求职管理/岗位简历/.gitkeep
+求职管理/规则/个人档案.md
+求职管理/模板/主简历.html
+求职管理/协调交接.md
+.env*
+.claude/settings.local.json
+
+# 本机生成
+*.exe
+.venv/
+__pycache__/
